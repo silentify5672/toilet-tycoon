@@ -1,0 +1,85 @@
+{
+  "name": "toilet-tycoon",
+  "tree": {
+    "$className": "DataModel",
+    "ReplicatedStorage": {
+      "$className": "ReplicatedStorage",
+      "$ignoreUnknownInstances": true,
+      "Config": {
+        "$path": "src/ReplicatedStorage/Config.luau"
+      },
+      "Catalog": {
+        "$path": "src/ReplicatedStorage/Catalog.luau"
+      },
+      "Store": {
+        "$path": "src/ReplicatedStorage/Store.luau"
+      },
+      "Rewards": {
+        "$path": "src/ReplicatedStorage/Rewards.luau"
+      }
+    },
+    "ServerScriptService": {
+      "$className": "ServerScriptService",
+      "$ignoreUnknownInstances": true,
+      "Main": {
+        "$path": "src/ServerScriptService/Main.server.luau"
+      },
+      "Admin": {
+        "$path": "src/ServerScriptService/Admin.server.luau"
+      },
+      "Modules": {
+        "$className": "Folder",
+        "$ignoreUnknownInstances": true,
+        "CustomerLooks": {
+          "$path": "src/ServerScriptService/Modules/CustomerLooks.luau"
+        },
+        "Plot": {
+          "$path": "src/ServerScriptService/Modules/Plot.luau"
+        },
+        "Shared": {
+          "$path": "src/ServerScriptService/Modules/Shared.luau"
+        }
+      }
+    },
+    "ServerStorage": {
+      "$className": "ServerStorage",
+      "$ignoreUnknownInstances": true,
+      "AdminPanel": {
+        "$className": "ScreenGui",
+        "$properties": {
+          "ResetOnSpawn": false
+        },
+        "$ignoreUnknownInstances": true,
+        "AdminClient": {
+          "$path": "src/ServerStorage/AdminPanel/AdminClient.client.luau"
+        }
+      }
+    },
+    "StarterPlayer": {
+      "$className": "StarterPlayer",
+      "$ignoreUnknownInstances": true,
+      "StarterPlayerScripts": {
+        "$className": "StarterPlayerScripts",
+        "$ignoreUnknownInstances": true,
+        "ClientMain": {
+          "$path": "src/StarterPlayer/StarterPlayerScripts/ClientMain.client.luau"
+        },
+        "ClientShop": {
+          "$path": "src/StarterPlayer/StarterPlayerScripts/ClientShop.client.luau"
+        },
+        "ClientBuild": {
+          "$path": "src/StarterPlayer/StarterPlayerScripts/ClientBuild.client.luau"
+        },
+        "ClientVisit": {
+          "$path": "src/StarterPlayer/StarterPlayerScripts/ClientVisit.client.luau"
+        },
+        "ClientStore": {
+          "$path": "src/StarterPlayer/StarterPlayerScripts/ClientStore.client.luau"
+        },
+        "ClientRewards": {
+          "$path": "src/StarterPlayer/StarterPlayerScripts/ClientRewards.client.luau"
+        }
+      }
+    }
+  }
+}
